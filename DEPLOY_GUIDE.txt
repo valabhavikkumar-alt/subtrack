@@ -1,0 +1,93 @@
+# SubTrack — Deployment Guide
+# How to get your app live on GitHub Pages (free)
+
+=============================================
+STEP 1 — Upload your files to GitHub
+=============================================
+
+1. Go to https://github.com and sign in (or create a free account)
+
+2. Click the "+" button (top right) → "New repository"
+
+3. Name it:  subtrack
+   Keep it Public
+   Click "Create repository"
+
+4. On the next screen, click "uploading an existing file"
+
+5. Upload ALL these files:
+   - index.html
+   - manifest.json
+   - sw.js
+   - icons/icon-192.png
+   - icons/icon-512.png
+
+   (Drag them all at once — upload the icons folder too)
+
+6. Click "Commit changes"
+
+
+=============================================
+STEP 2 — Enable GitHub Pages
+=============================================
+
+1. In your repository, click "Settings" (top tab)
+
+2. Scroll down to "Pages" in the left sidebar
+
+3. Under "Branch" — select "main" and click Save
+
+4. Wait 1-2 minutes, then your app will be live at:
+   https://YOUR-GITHUB-USERNAME.github.io/subtrack/
+
+
+=============================================
+STEP 3 — Install on your Android phone
+=============================================
+
+1. Open Chrome on your Android phone
+
+2. Go to your app URL:
+   https://YOUR-GITHUB-USERNAME.github.io/subtrack/
+
+3. You'll see a banner saying "Add SubTrack to Home Screen"
+   Tap it → tap "Install"
+
+4. SubTrack will appear on your home screen like a real app!
+   It works offline too.
+
+
+=============================================
+STEP 4 — Enable Notifications
+=============================================
+
+1. Open SubTrack from your home screen
+
+2. Tap the 🔔 bell icon (top right)
+
+3. Allow notifications when Chrome asks
+
+4. SubTrack will alert you when subscriptions are about to expire!
+   (It checks every time you open the app)
+
+
+=============================================
+TIPS
+=============================================
+
+- Your data is saved on your phone's browser storage
+- To back it up: open the app → tap Summary → screenshot it
+- To add more subscriptions: tap the + button
+- Tap any card to see full details or remove it
+
+=============================================
+YOUR FILES TO UPLOAD
+=============================================
+
+subtrack/
+├── index.html          ← Main app
+├── manifest.json       ← Makes it installable
+├── sw.js               ← Enables offline + notifications
+└── icons/
+    ├── icon-192.png    ← App icon
+    └── icon-512.png    ← App icon (large)
